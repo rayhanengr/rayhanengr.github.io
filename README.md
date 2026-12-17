@@ -1,6 +1,6 @@
 # MD RAYHAN ALI | Software Engineer
 
-Welcome to my official portfolio repository.
+Welcome to my official GitHub Pages repository.
 
 I am **MD RAYHAN ALI**, a Software Engineer based in Tokyo, Japan. I work across software engineering, web development, C#/.NET applications, LiDAR technology, 3D point cloud processing, CAD engineering, and database development.
 
@@ -14,9 +14,9 @@ I am passionate about technology, continuous learning, and building practical so
 
 I am a Software Engineer with professional experience in software development, web technologies, and engineering applications.
 
-I currently work at **Nexus Solutions Co., Ltd.** in Japan, where I work with LiDAR technology, C#/.NET, Livox SDK, SQL Server, and engineering software solutions.
+I currently work at **Nexus Solutions Co., Ltd.** in Japan, where I work with LiDAR technology, Livox SDK, C#/.NET, WinForms, SQL Server, and engineering software solutions.
 
-Alongside my professional career, I am pursuing my bachelor's degree at **Tokyo Online University (東京通信大学)**.
+Alongside my professional career, I am pursuing my bachelor's degree at **Tokyo Online University (東京通信大学)**, specializing in IT and Information Systems.
 
 I enjoy learning new technologies, solving technical problems, and developing software that makes practical work more efficient.
 
@@ -27,6 +27,7 @@ I enjoy learning new technologies, solving technical problems, and developing so
 - **Course:** IT and Information Systems (IT・情報システムコース)
 - **Student Status:** Regular Student – Third-Year Transfer (正科生・3年次編入学)
 - **Expected Graduation:** September 2028
+- **Location:** Japan
 
 ### CAD製図専門学校
 - **Department:** CADIT科
@@ -34,10 +35,11 @@ I enjoy learning new technologies, solving technical problems, and developing so
 - **Completed:** 2021
 - **Location:** Japan
 
-### Kyushu Eisu Gakkan, Japan
+### Kyushu Eisu Gakkan
 - **Field:** Japanese Language Education
 - **Duration:** 2 Years and 4 Months
 - **Completed:** 2019
+- **Location:** Fukuoka, Japan
 
 ### Bachelor of Business Administration (BBA)
 - **Field:** Management
@@ -45,8 +47,35 @@ I enjoy learning new technologies, solving technical problems, and developing so
 
 ## Certifications & Language Proficiency
 
-- **Japanese Language Proficiency:** JLPT N2
-- **English Language Proficiency:** CEFR C1 Certificate
+### Japanese Language Proficiency Test (JLPT)
+- **Level:** N2
+- **Language:** Japanese
+
+### English Language Proficiency
+- **Level:** CEFR C1
+- **Certification:** English C1 Certificate
+
+## Academic Achievements
+
+### Examination for Japanese University Admission for International Students (EJU)
+
+- **Examination Year:** 2018
+- **Examination Date:** June 17, 2018
+- **Issuing Organization:** Japan Student Services Organization (JASSO)
+
+**Japanese Language**
+- Listening and Listening-Reading: 122/200
+- Reading: 114/200
+- Japanese Total: 236/400
+- Writing: 25/50
+
+**Science**
+- Chemistry: 49/100
+- Biology: 46/100
+
+**Mathematics**
+- Course: Mathematics Course 2
+- Score: 90/200
 
 ## Additional Education & Training
 
@@ -65,12 +94,13 @@ I work with:
 - C# and .NET application development
 - LiDAR technology and Livox SDK
 - 3D point cloud processing
+- WinForms desktop applications
 - SQL Server and database applications
 - Engineering and measurement software
 
 ### Previous Professional Experience
 
-I have also gained experience in:
+I have also gained professional experience in:
 - Web Development
 - Frontend Development
 - C#/.NET Software Development
@@ -165,7 +195,7 @@ rayhanengr.github.io/
 
 ## Website & SEO
 
-I maintain this portfolio using GitHub Pages and use the following resources to help search engines understand and discover my website:
+I maintain my personal portfolio using GitHub Pages and use the following resources to help search engines understand and discover my website:
 
 - `robots.txt` — Search engine crawling instructions.
 - `sitemap.xml` — XML sitemap.
@@ -175,7 +205,7 @@ I maintain this portfolio using GitHub Pages and use the following resources to 
 
 ## Deployment
 
-This portfolio is hosted with **GitHub Pages**.
+This portfolio is hosted using **GitHub Pages**.
 
 **Live Website:** https://rayhanengr.github.io/
 
